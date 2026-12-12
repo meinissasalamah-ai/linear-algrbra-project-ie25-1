@@ -12,11 +12,16 @@ if menu == "Between Two Cities":
     
     # Koordinat sederhana (X, Y) sebagai analogi posisi kota
     cities = {
-        "Jakarta": [0, 5],
-        "Bandung": [2, 4],
-        "Semarang": [6, 4],
-        "Yogyakarta": [5, 2],
-        "Surabaya": [8, 3]
+        "Jakarta": [-6.2088, 106.8456],
+        "Bogor": [-6.5971, 106.8060],
+        "Bandung": [-6.9175, 107.6191],
+        "Cirebon": [-6.7063, 108.5570],
+        "Semarang": [-6.9667, 110.4167],
+        "Yogyakarta": [-7.7956, 110.3695],
+        "Solo": [-7.5755, 110.8243],
+        "Surabaya": [-7.2575, 112.7521],
+        "Malang": [-7.9666, 112.6326],
+        "Banyuwangi": [-8.2192, 114.3691}
     }
     
     # Input user
